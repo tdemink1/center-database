@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
@@ -7,16 +7,16 @@
       "region": "JP",
       "date": "2026-12-18",
       "current": null,
-      "expectation": "Meeting follows the ECB/BoE decisions on Dec 17; policy rate and pricing not verified.",
-      "source": "https://tickward.com/en/calendars/central-bank-meeting-dates/2026"
+      "expectation": "A Reuters poll (Oct) had 86% of economists expecting a 25 bp hike to 1.50% in December, with a further rise to 1.75% by end-March seen by nearly 60%. Starting rate and final pricing not verified.",
+      "source": "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"
     },
     {
       "bank": "Federal Reserve (FOMC)",
       "region": "US",
       "date": "2026-12-09",
       "current": "3.75%\u20134.00% (held Oct 28; Cook and Hammack dissented in favor of a hike)",
-      "expectation": "October CPI (Nov 10) ran hotter than forecast and Oct 28 minutes (Nov 18) showed growing inflation unease. After the strong October jobs report (+165K vs 59K expected), reporting put CME FedWatch odds of a 25 bp hike on Dec 9 at roughly 77-79%; a fresher Nov 30 reading could not be verified. 10-year yield closed at 4.92% on Nov 30 per market data. The November jobs report (Dec 4) is the last major data point before the meeting.",
-      "source": "https://www.webull.com/news/15883683924537344"
+      "expectation": "Markets price a 25 bp hike on Dec 9 at roughly 91% (one report cited 91.2% on Dec 2; earlier readings 85-90%+). ADP private payrolls for November were +76K on Dec 2 and the 10-year yield topped 5%. The November jobs report (Dec 4, consensus about 92-94K) is the last major data point before the meeting.",
+      "source": "https://stocksdownunder.com/us-stock-market-today-dow-rises-nasdaq-falls/"
     },
     {
       "bank": "ECB \u00b7 Bank of England",
@@ -28,20 +28,6 @@
     }
   ],
   "keyReleases": [
-    {
-      "date": "2026-12-01",
-      "event": "U.S. ISM Manufacturing PMI (Nov)",
-      "forecast": "55.0",
-      "previous": "55.5",
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "date": "2026-12-01",
-      "event": "U.S. JOLTS Job Openings (Oct)",
-      "forecast": "7.44M",
-      "previous": "7.52M",
-      "source": "https://www.forexfactory.com/calendar"
-    },
     {
       "date": "2026-12-03",
       "event": "U.S. ISM Services PMI (Nov)",

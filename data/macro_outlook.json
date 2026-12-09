@@ -1,29 +1,13 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
-      "bank": "Bank of Japan",
-      "region": "JP",
-      "date": "2026-12-18",
-      "current": null,
-      "expectation": "A Reuters poll (Oct) had 86% of economists expecting a 25 bp hike to 1.50% in December, with a further rise to 1.75% by end-March seen by nearly 60%. Starting rate and final pricing not verified.",
-      "source": "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"
-    },
-    {
-      "bank": "BoC · RBNZ · RBA · SNB",
-      "region": "CA/NZ/AU/CH",
-      "date": "2026-12-09",
-      "current": "BoC 2.50%; RBNZ 2.75%; RBA 4.85%; SNB 0.00%",
-      "expectation": "BoC (Dec 9) 25 bp hike to 2.75% (about 92% priced); RBNZ (Dec 9 NZ time) 25 bp hike to 3.00% (about 88% priced); RBA (Dec 8 decision, announced overnight Dec 7 ET) hold at 4.85%; SNB (Dec 10) hold at 0.00%.",
-      "source": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
-    },
-    {
-      "bank": "Federal Reserve (FOMC)",
-      "region": "US",
-      "date": "2026-12-09",
-      "current": "3.75%–4.00% (held Oct 28; Cook and Hammack dissented in favor of a hike)",
-      "expectation": "A 25 bp hike to 4.00%–4.25% is expected on Dec 9 (all 93 Reuters economists; statement 2:00 p.m. ET with updated projections and press conference); nearly 60% expect a further hike after December. CME FedWatch showed about 93% for 25 bp and 7% for 50 bp as of Dec 3 (secondary source, not re-checked today).",
+      "bank": "SNB · BoC · RBNZ",
+      "region": "CH/CA/NZ",
+      "date": "2026-12-10",
+      "current": "SNB 0.00%; BoC and RBNZ Dec 9 decisions released, outcomes not verified here (consensus was hikes to 2.75% and 3.00%)",
+      "expectation": "SNB (Dec 10) hold at 0.00% is the consensus in the live calendar feed. BoC and RBNZ actual results should be confirmed on their sites.",
       "source": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
     },
     {
@@ -33,16 +17,25 @@
       "current": "BoE Bank Rate 4.00% (raised 25 bp from 3.75% on Nov 5, 8–1 vote). ECB deposit rate 2.50% per Deutsche Bank commentary (not verified against the ECB).",
       "expectation": "Final 2026 decisions for both on Dec 17. A Reuters poll (reported Nov 12) had all 71 economists expecting an ECB hike of 25 bp to 2.75% in December. BoE says policy is not on a pre-set path, leaving December open.",
       "source": "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
+    },
+    {
+      "bank": "Bank of Japan",
+      "region": "JP",
+      "date": "2026-12-18",
+      "current": null,
+      "expectation": "A Reuters poll (Oct) had 86% of economists expecting a 25 bp hike to 1.50% in December, with a further rise to 1.75% by end-March seen by nearly 60%. Starting rate and final pricing not verified.",
+      "source": "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"
+    },
+    {
+      "bank": "Federal Reserve (FOMC)",
+      "region": "US",
+      "date": "2027-01-27",
+      "current": "4.00%–4.25% after a unanimous 25 bp hike on Dec 9 (from 3.75%–4.00%)",
+      "expectation": "Projections released Dec 9 signal further tightening in 2027, with at least two more hikes in the median dot and some officials penciling in a third (reports differ). Next meeting date (late January 2027) not verified; no current FedWatch odds checked.",
+      "source": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
     }
   ],
   "keyReleases": [
-    {
-      "date": "2026-12-09",
-      "event": "FOMC rate decision and projections (Dec 8–9 meeting)",
-      "forecast": "25 bp hike to 4.00%–4.25%",
-      "previous": "3.75%–4.00%",
-      "source": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
-    },
     {
       "date": "2026-12-10",
       "event": "U.S. CPI (Nov), 8:30 a.m. ET",

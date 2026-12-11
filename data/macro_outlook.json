@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
-    {
-      "bank": "SNB · BoC · RBNZ",
-      "region": "CH/CA/NZ",
-      "date": "2026-12-10",
-      "current": "SNB 0.00%; BoC and RBNZ Dec 9 decisions released, outcomes not verified here (consensus was hikes to 2.75% and 3.00%)",
-      "expectation": "SNB (Dec 10) hold at 0.00% is the consensus in the live calendar feed. BoC and RBNZ actual results should be confirmed on their sites.",
-      "source": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
-    },
     {
       "bank": "ECB · Bank of England",
       "region": "EU/UK",
       "date": "2026-12-17",
-      "current": "BoE Bank Rate 4.00% (raised 25 bp from 3.75% on Nov 5, 8–1 vote). ECB deposit rate 2.50% per Deutsche Bank commentary (not verified against the ECB).",
-      "expectation": "Final 2026 decisions for both on Dec 17. A Reuters poll (reported Nov 12) had all 71 economists expecting an ECB hike of 25 bp to 2.75% in December. BoE says policy is not on a pre-set path, leaving December open.",
-      "source": "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
+      "current": "BoE Bank Rate 4.00% (raised 25 bp from 3.75% on Nov 5, 8–1 vote). ECB deposit rate 2.50%.",
+      "expectation": "Final 2026 decisions for both on Dec 17 (ECB 14:15 CET with new staff projections; BoE noon UK time). A Reuters poll (Nov 12) had all 71 economists expecting an ECB hike of 25 bp to 2.75%; previews also lean toward a BoE hike, but the BoE says policy is not on a pre-set path. Latest market pricing not verified.",
+      "source": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
     },
     {
       "bank": "Bank of Japan",
       "region": "JP",
       "date": "2026-12-18",
-      "current": null,
-      "expectation": "A Reuters poll (Oct) had 86% of economists expecting a 25 bp hike to 1.50% in December, with a further rise to 1.75% by end-March seen by nearly 60%. Starting rate and final pricing not verified.",
-      "source": "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"
+      "current": "Policy rate 1.25% per FXStreet's preview.",
+      "expectation": "Most economists polled by Reuters expect a 25 bp hike to 1.50%; one source put overnight-index-swap pricing near 80% as of Nov 26 (may be stale).",
+      "source": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
     },
     {
       "bank": "Federal Reserve (FOMC)",
       "region": "US",
       "date": "2027-01-27",
-      "current": "4.00%–4.25% after a unanimous 25 bp hike on Dec 9 (from 3.75%–4.00%)",
-      "expectation": "Projections released Dec 9 signal further tightening in 2027, with at least two more hikes in the median dot and some officials penciling in a third (reports differ). Next meeting date (late January 2027) not verified; no current FedWatch odds checked.",
+      "current": "4.00%–4.25% after a 25 bp hike on Dec 9 (from 3.75%–4.00%)",
+      "expectation": "Projections released Dec 9 signal further tightening in 2027. Press reports put the odds of a January hike anywhere from about a coin flip to 75%, depending on the source, with upcoming CPI and payrolls seen as decisive. Next meeting date (late January 2027) and CME FedWatch odds not verified.",
       "source": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+    },
+    {
+      "bank": "Bank of Canada · RBNZ",
+      "region": "CA/NZ",
+      "date": "2026-12-09",
+      "current": "BoC raised 25 bp to 2.75% on Dec 9 and dropped its earlier hint of further hikes; RBNZ raised the OCR 25 bp to 3.00% (third 2026 hike) and signaled further increases toward about 3.5%.",
+      "expectation": "No further meetings in 2026. BoC says future moves depend on incoming data; RBNZ projects gradual OCR increases in 2027.",
+      "source": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
     }
   ],
   "keyReleases": [
     {
-      "date": "2026-12-10",
-      "event": "U.S. CPI (Nov), 8:30 a.m. ET",
-      "forecast": "Headline 0.0% m/m per Newsquawk (-0.1% per the live calendar feed and Barclays), 3.7% y/y; core +0.2% m/m, 2.9% y/y",
-      "previous": "Headline +0.4% m/m, 3.7% y/y; core +0.3% m/m, 2.6% y/y",
-      "source": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
-    },
-    {
-      "date": "2026-12-11",
-      "event": "UK GDP (Oct), m/m",
-      "forecast": "0.1%",
-      "previous": "0.2%",
-      "source": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+      "date": "2026-12-15",
+      "event": "U.S. PPI (Nov)",
+      "forecast": null,
+      "previous": null,
+      "source": "https://features.financialjuice.com/2026/12/11/week-ahead-economic-indicators-14th-18th-december-us/"
     },
     {
       "date": "2026-12-16",
-      "event": "U.S. Retail Sales (Nov); date unconfirmed",
+      "event": "U.S. Retail Sales (Nov) and flash S&P Global PMIs (Dec); date per most calendars, some list Dec 15",
+      "forecast": null,
+      "previous": "Retail sales +0.2% m/m in Oct (Sep +0.8%); PMIs: manufacturing 53.8 (Oct 54.9), services 53.8 (Oct 56.1)",
+      "source": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "UK Retail Sales (Nov)",
       "forecast": null,
       "previous": null,
-      "source": "https://fedratecalc.com/us-economic-calendar/"
+      "source": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
     }
   ]
 }

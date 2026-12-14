@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
@@ -7,7 +7,7 @@
       "region": "EU/UK",
       "date": "2026-12-17",
       "current": "BoE Bank Rate 4.00% (raised 25 bp from 3.75% on Nov 5, 8–1 vote). ECB deposit rate 2.50%.",
-      "expectation": "Final 2026 decisions for both on Dec 17 (ECB 14:15 CET with new staff projections; BoE noon UK time). A Reuters poll (Nov 12) had all 71 economists expecting an ECB hike of 25 bp to 2.75%; previews also lean toward a BoE hike, but the BoE says policy is not on a pre-set path. Latest market pricing not verified.",
+      "expectation": "Final 2026 decisions for both on Dec 17 (ECB 14:15 CET with new staff projections; BoE noon UK time). A Reuters poll (Nov 12) had all 71 economists expecting an ECB hike of 25 bp to 2.75%; previews also lean toward a BoE hike, but the BoE says policy is not on a pre-set path. Latest market pricing not verified. One calendar (CMC Markets) lists the ECB decision on Dec 14, conflicting with the Dec 17 date used here; Dec 17 retained per FXStreet.",
       "source": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
     },
     {
@@ -23,8 +23,8 @@
       "region": "US",
       "date": "2027-01-27",
       "current": "4.00%–4.25% after a 25 bp hike on Dec 9 (from 3.75%–4.00%)",
-      "expectation": "Projections released Dec 9 signal further tightening in 2027. Press reports put the odds of a January hike anywhere from about a coin flip to 75%, depending on the source, with upcoming CPI and payrolls seen as decisive. Next meeting date (late January 2027) and CME FedWatch odds not verified.",
-      "source": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+      "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business), and Morgan Stanley and Barclays now see at least two. January odds remain unverified; CME FedWatch pricing not checked.",
+      "source": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/"
     },
     {
       "bank": "Bank of Canada · RBNZ",
@@ -38,17 +38,24 @@
   "keyReleases": [
     {
       "date": "2026-12-15",
-      "event": "U.S. PPI (Nov)",
-      "forecast": null,
-      "previous": null,
+      "event": "U.S. PPI (Nov), 8:30 ET",
+      "forecast": "PPI -0.2% m/m; core PPI +0.2% m/m (live calendar consensus)",
+      "previous": "PPI +0.3% m/m; core +0.3% m/m",
       "source": "https://features.financialjuice.com/2026/12/11/week-ahead-economic-indicators-14th-18th-december-us/"
     },
     {
       "date": "2026-12-16",
       "event": "U.S. Retail Sales (Nov) and flash S&P Global PMIs (Dec); date per most calendars, some list Dec 15",
-      "forecast": null,
-      "previous": "Retail sales +0.2% m/m in Oct (Sep +0.8%); PMIs: manufacturing 53.8 (Oct 54.9), services 53.8 (Oct 56.1)",
+      "forecast": "Retail sales 0.0% m/m; core -0.1% m/m (live calendar consensus)",
+      "previous": "Retail sales +0.2% m/m in Oct (core +0.6%); PMIs: manufacturing 53.8 (Oct 54.9), services 53.8 (Oct 56.1)",
       "source": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "UK CPI (Nov) y/y, ahead of the BoE decision",
+      "forecast": "3.7%",
+      "previous": "3.6%",
+      "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
     },
     {
       "date": "2026-12-18",

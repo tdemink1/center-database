@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
       "bank": "ECB · Bank of England",
       "region": "EU/UK",
       "date": "2026-12-17",
-      "current": "BoE Bank Rate 4.00% (raised 25 bp from 3.75% on Nov 5, 8–1 vote). ECB deposit rate 2.50%.",
-      "expectation": "Final 2026 decisions for both on Dec 17 (ECB 14:15 CET with new staff projections; BoE noon UK time). A Reuters poll (Nov 12) had all 71 economists expecting an ECB hike of 25 bp to 2.75%; previews also lean toward a BoE hike, but the BoE says policy is not on a pre-set path. Latest market pricing not verified. One calendar (CMC Markets) lists the ECB decision on Dec 14, conflicting with the Dec 17 date used here; Dec 17 retained per FXStreet.",
+      "current": "BoE Bank Rate 4.00% (raised 25 bp on Nov 5). ECB deposit rate 2.50% per most previews; the live calendar lists the main refinancing rate at 2.65%, so levels conflict across sources.",
+      "expectation": "Final 2026 decisions on Dec 17 (ECB 14:15 CET with new staff projections; BoE noon UK time). Most previews expect a 25 bp ECB hike (Reuters poll: all economists polled) and lean toward a BoE hike to 4.25% (live-calendar consensus; one preview puts market pricing near 80%), while at least one preview expects a BoE hold. Latest market pricing not independently verified.",
       "source": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
     },
     {
@@ -15,7 +15,7 @@
       "region": "JP",
       "date": "2026-12-18",
       "current": "Policy rate 1.25% per FXStreet's preview.",
-      "expectation": "Most economists polled by Reuters expect a 25 bp hike to 1.50%; one source put overnight-index-swap pricing near 80% as of Nov 26 (may be stale).",
+      "expectation": "Decision Dec 18 (Tokyo, announced late Dec 17 ET). Most previews, citing a Reuters poll and press reports, expect a 25 bp hike to 1.50%; markets reported nearly fully priced for another hike by June. Starting level (1.25%) per FXStreet.",
       "source": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
     },
     {
@@ -23,7 +23,7 @@
       "region": "US",
       "date": "2027-01-27",
       "current": "4.00%–4.25% after a 25 bp hike on Dec 9 (from 3.75%–4.00%)",
-      "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business), and Morgan Stanley and Barclays now see at least two. January odds remain unverified; CME FedWatch pricing not checked.",
+      "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business). January odds and CME FedWatch pricing not verified.",
       "source": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/"
     },
     {
@@ -37,32 +37,39 @@
   ],
   "keyReleases": [
     {
-      "date": "2026-12-15",
-      "event": "U.S. PPI (Nov), 8:30 ET",
-      "forecast": "PPI -0.2% m/m; core PPI +0.2% m/m (live calendar consensus)",
-      "previous": "PPI +0.3% m/m; core +0.3% m/m",
-      "source": "https://features.financialjuice.com/2026/12/11/week-ahead-economic-indicators-14th-18th-december-us/"
+      "date": "2026-12-17",
+      "event": "U.S. Weekly Jobless Claims (week to Dec 12) and Philly Fed Manufacturing Index (Dec), 8:30 ET",
+      "forecast": "Claims about 195K (calendar consensus varies 185K-210K); Philly Fed 12.3",
+      "previous": "Claims 193K; Philly Fed 6.3",
+      "source": "https://www.investing.com/economic-calendar/initial-jobless-claims-294"
     },
     {
-      "date": "2026-12-16",
-      "event": "U.S. Retail Sales (Nov) and flash S&P Global PMIs (Dec); date per most calendars, some list Dec 15",
-      "forecast": "Retail sales 0.0% m/m; core -0.1% m/m (live calendar consensus)",
-      "previous": "Retail sales +0.2% m/m in Oct (core +0.6%); PMIs: manufacturing 53.8 (Oct 54.9), services 53.8 (Oct 56.1)",
-      "source": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+      "date": "2026-12-17",
+      "event": "ECB and Bank of England rate decisions (see central banks)",
+      "forecast": "ECB main refinancing rate 2.90% (calendar); BoE Bank Rate 4.25%, vote 5-0-4",
+      "previous": "ECB 2.65% (calendar); BoE 4.00%, vote 9-0-0",
+      "source": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
     },
     {
-      "date": "2026-12-16",
-      "event": "UK CPI (Nov) y/y, ahead of the BoE decision",
-      "forecast": "3.7%",
-      "previous": "3.6%",
-      "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+      "date": "2026-12-17",
+      "event": "Micron (MU) fiscal Q1 earnings, after the close",
+      "forecast": null,
+      "previous": null,
+      "source": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
     },
     {
       "date": "2026-12-18",
-      "event": "UK Retail Sales (Nov)",
+      "event": "UK Retail Sales (Nov) m/m; U.S. final UMich Consumer Sentiment (Dec), 10:00 ET",
+      "forecast": "UK retail sales -0.3%; UMich sentiment 55.8",
+      "previous": "UK +0.7%; UMich 55.7 (inflation expectations 3.5%)",
+      "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "U.S. Personal Income and Outlays / PCE (date per one release calendar, unconfirmed)",
       "forecast": null,
-      "previous": null,
-      "source": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
+      "previous": "Oct PCE prices +0.3% m/m, 3.8% y/y; core 3.3% y/y",
+      "source": "https://edwardlane.substack.com/p/economic-report-for-december-12-2026"
     }
   ]
 }

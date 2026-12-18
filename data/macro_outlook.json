@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
-      "bank": "ECB · Bank of England",
+      "bank": "ECB \u00b7 Bank of England",
       "region": "EU/UK",
-      "date": "2026-12-17",
-      "current": "BoE Bank Rate 4.00% (raised 25 bp on Nov 5). ECB deposit rate 2.50% per most previews; the live calendar lists the main refinancing rate at 2.65%, so levels conflict across sources.",
-      "expectation": "Final 2026 decisions on Dec 17 (ECB 14:15 CET with new staff projections; BoE noon UK time). Most previews expect a 25 bp ECB hike (Reuters poll: all economists polled) and lean toward a BoE hike to 4.25% (live-calendar consensus; one preview puts market pricing near 80%), while at least one preview expects a BoE hold. Latest market pricing not independently verified.",
-      "source": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
+      "date": "2027-02-04",
+      "current": "ECB raised all three key rates 25 bp on Dec 17: deposit rate 2.75% (from 2.50%, effective Dec 23), main refinancing 2.90%, marginal lending 3.15%; third hike of 2026. BoE decision of Dec 17 (consensus: hike to 4.25% from 4.00%, vote 5-0-4) could not be verified from the sources checked.",
+      "expectation": "ECB did not pre-commit to a rate path; next ECB decision Feb 4, 2027. BoE outcome and next meeting date not verified; confirm with the BoE release.",
+      "source": "https://finwire.io/news/forex-news/ecb-raises-deposit-rate-to-275-in-dec-2026"
     },
     {
       "bank": "Bank of Japan",
       "region": "JP",
       "date": "2026-12-18",
-      "current": "Policy rate 1.25% per FXStreet's preview.",
-      "expectation": "Decision Dec 18 (Tokyo, announced late Dec 17 ET). Most previews, citing a Reuters poll and press reports, expect a 25 bp hike to 1.50%; markets reported nearly fully priced for another hike by June. Starting level (1.25%) per FXStreet.",
-      "source": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+      "current": "Policy rate raised 25 bp to 1.50% on Dec 18 (a 31-year high), by a 7-2 vote; Asada and Sato dissented.",
+      "expectation": "BoJ flagged Middle East developments, AI-related demand and yen moves as risks that could push inflation above its 2% target. Next meeting date and market pricing not verified.",
+      "source": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
     },
     {
       "bank": "Federal Reserve (FOMC)",
       "region": "US",
       "date": "2027-01-27",
-      "current": "4.00%–4.25% after a 25 bp hike on Dec 9 (from 3.75%–4.00%)",
+      "current": "4.00%\u20134.25% after a 25 bp hike on Dec 9 (from 3.75%\u20134.00%)",
       "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business). January odds and CME FedWatch pricing not verified.",
       "source": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/"
     },
     {
-      "bank": "Bank of Canada · RBNZ",
+      "bank": "Bank of Canada \u00b7 RBNZ",
       "region": "CA/NZ",
       "date": "2026-12-09",
       "current": "BoC raised 25 bp to 2.75% on Dec 9 and dropped its earlier hint of further hikes; RBNZ raised the OCR 25 bp to 3.00% (third 2026 hike) and signaled further increases toward about 3.5%.",
@@ -36,34 +36,6 @@
     }
   ],
   "keyReleases": [
-    {
-      "date": "2026-12-17",
-      "event": "U.S. Weekly Jobless Claims (week to Dec 12) and Philly Fed Manufacturing Index (Dec), 8:30 ET",
-      "forecast": "Claims about 195K (calendar consensus varies 185K-210K); Philly Fed 12.3",
-      "previous": "Claims 193K; Philly Fed 6.3",
-      "source": "https://www.investing.com/economic-calendar/initial-jobless-claims-294"
-    },
-    {
-      "date": "2026-12-17",
-      "event": "ECB and Bank of England rate decisions (see central banks)",
-      "forecast": "ECB main refinancing rate 2.90% (calendar); BoE Bank Rate 4.25%, vote 5-0-4",
-      "previous": "ECB 2.65% (calendar); BoE 4.00%, vote 9-0-0",
-      "source": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
-    },
-    {
-      "date": "2026-12-17",
-      "event": "Micron (MU) fiscal Q1 earnings, after the close",
-      "forecast": null,
-      "previous": null,
-      "source": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
-    },
-    {
-      "date": "2026-12-18",
-      "event": "UK Retail Sales (Nov) m/m; U.S. final UMich Consumer Sentiment (Dec), 10:00 ET",
-      "forecast": "UK retail sales -0.3%; UMich sentiment 55.8",
-      "previous": "UK +0.7%; UMich 55.7 (inflation expectations 3.5%)",
-      "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
-    },
     {
       "date": "2026-12-23",
       "event": "U.S. Personal Income and Outlays / PCE (date per one release calendar, unconfirmed)",

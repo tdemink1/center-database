@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
       "bank": "ECB \u00b7 Bank of England",
       "region": "EU/UK",
       "date": "2027-02-04",
-      "current": "ECB raised all three key rates 25 bp on Dec 17: deposit rate 2.75% (from 2.50%, effective Dec 23), main refinancing 2.90%, marginal lending 3.15%; third hike of 2026. BoE decision of Dec 17 (consensus: hike to 4.25% from 4.00%, vote 5-0-4) could not be verified from the sources checked.",
-      "expectation": "ECB did not pre-commit to a rate path; next ECB decision Feb 4, 2027. BoE outcome and next meeting date not verified; confirm with the BoE release.",
-      "source": "https://finwire.io/news/forex-news/ecb-raises-deposit-rate-to-275-in-dec-2026"
+      "current": "ECB raised all three key rates 25 bp on Dec 17: deposit rate 2.75% (from 2.50%, effective Dec 23), main refinancing 2.90%, marginal lending 3.15%; third hike of 2026. Bank of England held Bank Rate at 4.00% on Dec 17 by a 5-4 vote (four members wanted a hike to 4.25%), after a hike in November; most economists had expected a hike.",
+      "expectation": "ECB did not pre-commit to a rate path; next ECB decision Feb 4, 2027. Next BoE decision is also Feb 4, 2027 (with the Monetary Policy Report); one report cited futures pricing of roughly a 60% chance of a February BoE hike.",
+      "source": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?t=1217"
     },
     {
       "bank": "Bank of Japan",
@@ -23,7 +23,7 @@
       "region": "US",
       "date": "2027-01-27",
       "current": "4.00%\u20134.25% after a 25 bp hike on Dec 9 (from 3.75%\u20134.00%)",
-      "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business). January odds and CME FedWatch pricing not verified.",
+      "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business). Next FOMC decision Jan 27, 2027. A secondhand report cites CME FedWatch pricing at least 50 bp of hikes through 2027, but an exact January probability could not be verified.",
       "source": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/"
     },
     {
@@ -37,11 +37,46 @@
   ],
   "keyReleases": [
     {
+      "date": "2026-12-22",
+      "event": "U.S. CB Consumer Confidence (Dec)",
+      "forecast": "101.6",
+      "previous": "103.3",
+      "source": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+    },
+    {
       "date": "2026-12-23",
-      "event": "U.S. Personal Income and Outlays / PCE (date per one release calendar, unconfirmed)",
+      "event": "U.S. Core PCE Price Index m/m (Nov)",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "U.S. Final GDP q/q (Q3)",
+      "forecast": "4.3%",
+      "previous": "4.3%",
+      "source": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "U.S. Durable Goods Orders (Nov)",
+      "forecast": "-0.5%",
+      "previous": null,
+      "source": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "U.S. Initial Jobless Claims (U.S. stocks close 1:00 PM ET, bonds 2:00 PM ET; markets closed Dec 25)",
       "forecast": null,
-      "previous": "Oct PCE prices +0.3% m/m, 3.8% y/y; core 3.3% y/y",
-      "source": "https://edwardlane.substack.com/p/economic-report-for-december-12-2026"
+      "previous": null,
+      "source": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Japan Tokyo Core CPI y/y (Dec)",
+      "forecast": "3.2%",
+      "previous": "2.9%",
+      "source": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     }
   ]
 }

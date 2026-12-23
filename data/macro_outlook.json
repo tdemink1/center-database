@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
@@ -23,7 +23,7 @@
       "region": "US",
       "date": "2027-01-27",
       "current": "4.00%\u20134.25% after a 25 bp hike on Dec 9 (from 3.75%\u20134.00%)",
-      "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business). Next FOMC decision Jan 27, 2027. A secondhand report cites CME FedWatch pricing at least 50 bp of hikes through 2027, but an exact January probability could not be verified.",
+      "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business). Next FOMC decision Jan 27, 2027. Secondhand reports cite CME FedWatch pricing at least 50 bp of hikes through 2027, but an exact January probability could not be verified. A Kalshi prediction market (undated snapshot, not CME data) priced a Jan 27 hike at roughly 85%; unverified.",
       "source": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/"
     },
     {
@@ -37,36 +37,8 @@
   ],
   "keyReleases": [
     {
-      "date": "2026-12-22",
-      "event": "U.S. CB Consumer Confidence (Dec)",
-      "forecast": "101.6",
-      "previous": "103.3",
-      "source": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
-    },
-    {
-      "date": "2026-12-23",
-      "event": "U.S. Core PCE Price Index m/m (Nov)",
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
-    },
-    {
-      "date": "2026-12-23",
-      "event": "U.S. Final GDP q/q (Q3)",
-      "forecast": "4.3%",
-      "previous": "4.3%",
-      "source": "https://tradingeconomics.com/articles/12182026183700.htm"
-    },
-    {
-      "date": "2026-12-23",
-      "event": "U.S. Durable Goods Orders (Nov)",
-      "forecast": "-0.5%",
-      "previous": null,
-      "source": "https://tradingeconomics.com/articles/12182026183700.htm"
-    },
-    {
       "date": "2026-12-24",
-      "event": "U.S. Initial Jobless Claims (U.S. stocks close 1:00 PM ET, bonds 2:00 PM ET; markets closed Dec 25)",
+      "event": "U.S. Initial Jobless Claims (Dec 24: U.S. stocks close 1:00 PM ET, bonds 2:00 PM ET; markets closed Dec 25)",
       "forecast": null,
       "previous": null,
       "source": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"

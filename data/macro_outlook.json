@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
@@ -23,8 +23,8 @@
       "region": "US",
       "date": "2027-01-27",
       "current": "4.00%\u20134.25% after a 25 bp hike on Dec 9 (from 3.75%\u20134.00%)",
-      "expectation": "Fed raised 25 bp on Dec 9; projections point to two more hikes in 2027 (Reuters via Virginia Business). Next FOMC decision Jan 27, 2027. Secondhand reports cite CME FedWatch pricing at least 50 bp of hikes through 2027, but an exact January probability could not be verified. A Kalshi prediction market (undated snapshot, not CME data) priced a Jan 27 hike at roughly 85%; unverified.",
-      "source": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/"
+      "expectation": "Fed raised 25 bp on Dec 9; the median projection implies two more hikes in 2027 (end-2027 median 4.625%, per Newsquawk). Next FOMC decision Jan 27, 2027 (meeting Jan 26-27). Reports citing CME FedWatch put the chance of a 25 bp January hike at roughly 85% (one report 82.7%; varies by timestamp), up about 20 points in a month after hot core PCE (3.4% y/y). FOMC minutes of the Dec 8-9 meeting are due Dec 30.",
+      "source": "https://marketintellabs.com/research/fed-january-hike-odds-hit-85"
     },
     {
       "bank": "Bank of Canada \u00b7 RBNZ",
@@ -37,18 +37,46 @@
   ],
   "keyReleases": [
     {
-      "date": "2026-12-24",
-      "event": "U.S. Initial Jobless Claims (Dec 24: U.S. stocks close 1:00 PM ET, bonds 2:00 PM ET; markets closed Dec 25)",
+      "date": "2026-12-29",
+      "event": "U.S. FHFA and S&P/Case-Shiller Home Price Indexes (Oct)",
       "forecast": null,
       "previous": null,
-      "source": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
     },
     {
-      "date": "2026-12-24",
-      "event": "Japan Tokyo Core CPI y/y (Dec)",
-      "forecast": "3.2%",
-      "previous": "2.9%",
-      "source": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+      "date": "2026-12-30",
+      "event": "U.S. Chicago PMI (Dec); consensus estimates vary by source",
+      "forecast": null,
+      "previous": null,
+      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "FOMC Minutes (Dec 8-9 meeting), 2:00 PM ET",
+      "forecast": null,
+      "previous": null,
+      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "U.S. Initial Jobless Claims (bond market closes 2:00 PM ET)",
+      "forecast": "~185,000-190,000 (sources differ)",
+      "previous": "181,000",
+      "source": "https://schwabnetwork.com/articles/week-ahead-fomc-minutes-housing-data-in-final-2026-trading-week"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "U.S. stock markets closed for New Year's Day",
+      "forecast": null,
+      "previous": null,
+      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
+    },
+    {
+      "date": "2027-01-13",
+      "event": "U.S. CPI (Dec)",
+      "forecast": null,
+      "previous": null,
+      "source": "https://marketintellabs.com/research/fed-january-hike-odds-hit-85"
     }
   ]
 }

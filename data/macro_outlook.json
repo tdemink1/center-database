@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "note": "Curated outlook: central-bank meetings and consensus previews beyond the live weekly calendar. Refresh when expectations shift; probabilities move daily. Forecasts for listed releases come from the live weekly economic-calendar feed.",
   "centralBanks": [
     {
@@ -23,8 +23,8 @@
       "region": "US",
       "date": "2027-01-27",
       "current": "4.00%\u20134.25% after a 25 bp hike on Dec 9 (from 3.75%\u20134.00%)",
-      "expectation": "Fed raised 25 bp on Dec 9; the median projection implies two more hikes in 2027 (end-2027 median 4.625%, per Newsquawk). Next FOMC decision Jan 27, 2027 (meeting Jan 26-27). Reports citing CME FedWatch put the chance of a 25 bp January hike at roughly 85% (one report 82.7%; varies by timestamp), up about 20 points in a month after hot core PCE (3.4% y/y). FOMC minutes of the Dec 8-9 meeting are due Dec 30.",
-      "source": "https://marketintellabs.com/research/fed-january-hike-odds-hit-85"
+      "expectation": "Next FOMC decision Jan 27, 2027 (meeting Jan 26-27). Minutes of the Dec 8-9 meeting, released Dec 30, were reported to show wide support for further increases during 2027, without committing to January; one preview put January hike odds at 80% or higher (single uncorroborated source; check CME FedWatch). Prior reports cited roughly 85% after hot core PCE (3.4% y/y).",
+      "source": "https://www.economies.com/stocks/united-states-news/wall-street-extends-losses-as-fed-minutes-reinforce-rate-hike-expectations-51426"
     },
     {
       "bank": "Bank of Canada \u00b7 RBNZ",
@@ -37,46 +37,53 @@
   ],
   "keyReleases": [
     {
-      "date": "2026-12-29",
-      "event": "U.S. FHFA and S&P/Case-Shiller Home Price Indexes (Oct)",
-      "forecast": null,
-      "previous": null,
-      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
-    },
-    {
-      "date": "2026-12-30",
-      "event": "U.S. Chicago PMI (Dec); consensus estimates vary by source",
-      "forecast": null,
-      "previous": null,
-      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
-    },
-    {
-      "date": "2026-12-30",
-      "event": "FOMC Minutes (Dec 8-9 meeting), 2:00 PM ET",
-      "forecast": null,
-      "previous": null,
-      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
-    },
-    {
       "date": "2026-12-31",
       "event": "U.S. Initial Jobless Claims (bond market closes 2:00 PM ET)",
-      "forecast": "~185,000-190,000 (sources differ)",
+      "forecast": "~185,000 (range 185,000-195,000 across sources)",
       "previous": "181,000",
-      "source": "https://schwabnetwork.com/articles/week-ahead-fomc-minutes-housing-data-in-final-2026-trading-week"
+      "source": "https://analysisofficial.substack.com/p/global-macro-week-ahead-dec-28-2026jan"
     },
     {
       "date": "2027-01-01",
       "event": "U.S. stock markets closed for New Year's Day",
       "forecast": null,
       "previous": null,
-      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
+      "source": "https://analysisofficial.substack.com/p/global-macro-week-ahead-dec-28-2026jan"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "U.S. ISM Manufacturing PMI (Dec)",
+      "forecast": "~55.0-55.5 (sources differ)",
+      "previous": "55.4",
+      "source": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "U.S. JOLTS job openings (Nov)",
+      "forecast": null,
+      "previous": null,
+      "source": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+    },
+    {
+      "date": "2027-01-07",
+      "event": "U.S. ISM Services PMI (Dec)",
+      "forecast": "~55.8",
+      "previous": "55.1",
+      "source": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "U.S. Employment Situation / jobs report (Dec), 8:30 AM ET",
+      "forecast": null,
+      "previous": null,
+      "source": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
     },
     {
       "date": "2027-01-13",
       "event": "U.S. CPI (Dec)",
       "forecast": null,
       "previous": null,
-      "source": "https://marketintellabs.com/research/fed-january-hike-odds-hit-85"
+      "source": "https://admiralmarkets.com/analytics/traders-blog/us-economic-calendar-2027"
     }
   ]
 }
